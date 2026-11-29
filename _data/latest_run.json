@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T07:05:17Z",
+  "generated_at": "2026-11-29T07:14:08Z",
   "activity": {
-    "id": "21150036791",
-    "url": "https://www.strava.com/activities/21150036791",
-    "date_label": "sat 28 nov",
-    "description": "chrimmuh time in a-town, e-schrott pop up in wollyhood",
-    "distance_km": 7.3,
-    "duration_human": "44m 40",
-    "pace_human": "6:04/km",
-    "elevation_gain_m": 82,
-    "ascii_map": "       ●──┬╮  ╭●\n          ╰┤  ├╯\n           ╰─┬┤\n             ├╯\n             │\n           ╭┬╯\n          ─┼┤\n           ├┼┬┬╮\n╭┬─────────┴┴┴┴╯\n╰╯"
+    "id": "21161726189",
+    "url": "https://www.strava.com/activities/21161726189",
+    "date_label": "sun 29 nov",
+    "description": "there’s no better feeling than lacing up a fresh pair of carbons just like there’s no worse feeling than missing a pb you had in the bag by 2 seconds. 5k pb though so we’ll take it, target pace locked in for phoenix 🤝",
+    "distance_km": 16.8,
+    "duration_human": "1h 24",
+    "pace_human": "5:01/km",
+    "elevation_gain_m": 11,
+    "ascii_map": "    ╭●\n ╭┬─╯\n ├┤   ●╮\n─┼┤    │\n ╰┤    │\n  ╰─┬┬─┴─\n    ├┤\n    ╰┴────┬╮\n          ╰┴───╮\n               │"
   }
 }
