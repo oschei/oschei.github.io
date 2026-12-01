@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T07:16:35Z",
+  "generated_at": "2026-12-01T08:09:32Z",
   "activity": {
-    "id": "21161726189",
-    "url": "https://www.strava.com/activities/21161726189",
-    "date_label": "sun 29 nov",
-    "description": "there’s no better feeling than lacing up a fresh pair of carbons just like there’s no worse feeling than missing a pb you had in the bag by 2 seconds. 5k pb though so we’ll take it, target pace locked in for phoenix 🤝",
-    "distance_km": 16.8,
-    "duration_human": "1h 24",
-    "pace_human": "5:01/km",
-    "elevation_gain_m": 11,
-    "ascii_map": "    ╭●\n ╭──╯\n │    ●╮\n─┼╮    │\n ╰┤    │\n  ╰─┬┬─┴─\n    ├┤\n    ╰┴─────╮\n           ╰───╮\n               │"
+    "id": "21185704274",
+    "url": "https://www.strava.com/activities/21185704274",
+    "date_label": "tue 1 dec",
+    "description": "*1 day break",
+    "distance_km": 7.3,
+    "duration_human": "49m 30",
+    "pace_human": "6:48/km",
+    "elevation_gain_m": 89,
+    "ascii_map": "       ●─●┬┬──┬─\n          ╰┤  │\n           ╰─┬┤\n             ├┤\n             ├╯\n            ╭╯\n          ╭┬┤\n          ├┼┼╮\n         ╭┴┴┴┴──\n─────────╯"
   }
 }
