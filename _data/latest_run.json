@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T06:50:35Z",
+  "generated_at": "2026-12-03T06:51:15Z",
   "activity": {
     "id": "21210690714",
     "url": "https://www.strava.com/activities/21210690714",
@@ -10,6 +10,6 @@
     "duration_human": "1h 05",
     "pace_human": "6:08/km",
     "elevation_gain_m": 90,
-    "ascii_map": "       ●─────┬┬─\n             ├┤\n             ├┤\n             ├┤\n             ├╯\n            ╭┤\n            ├╯\n     ╭┬─────╯\n ╭┬┬┬┼┤\n─┴┴●┴┴┴─"
+    "ascii_map": "       ●─────┬┬─\n             ├┤\n             ├┤\n             ├┤\n             ├╯\n            ╭┤\n            ├╯\n    ╭┬──────╯\n ╭┬┬┼┤\n─┴┴●┴┴──"
   }
 }
