@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T08:09:32Z",
+  "generated_at": "2026-12-03T06:50:35Z",
   "activity": {
-    "id": "21185704274",
-    "url": "https://www.strava.com/activities/21185704274",
-    "date_label": "tue 1 dec",
-    "description": "*1 day break",
-    "distance_km": 7.3,
-    "duration_human": "49m 30",
-    "pace_human": "6:48/km",
-    "elevation_gain_m": 89,
-    "ascii_map": "       ●─●┬┬──┬─\n          ╰┤  │\n           ╰─┬┤\n             ├┤\n             ├╯\n            ╭╯\n          ╭┬┤\n          ├┼┼╮\n         ╭┴┴┴┴──\n─────────╯"
+    "id": "21210690714",
+    "url": "https://www.strava.com/activities/21210690714",
+    "date_label": "thu 3 dec",
+    "description": "g g g g day legends an absolute perler of frozen foggy track",
+    "distance_km": 10.7,
+    "duration_human": "1h 05",
+    "pace_human": "6:08/km",
+    "elevation_gain_m": 90,
+    "ascii_map": "       ●─────┬┬─\n             ├┤\n             ├┤\n             ├┤\n             ├╯\n            ╭┤\n            ├╯\n     ╭┬─────╯\n ╭┬┬┬┼┤\n─┴┴●┴┴┴─"
   }
 }
