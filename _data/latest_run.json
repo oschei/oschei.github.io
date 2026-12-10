@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T16:16:52Z",
+  "generated_at": "2026-12-10T12:43:28Z",
   "activity": {
-    "id": "21252132859",
-    "url": "https://www.strava.com/activities/21252132859",
-    "date_label": "sun 6 dec",
-    "description": "you already know i found some friends",
-    "distance_km": 16.1,
-    "duration_human": "1h 26",
-    "pace_human": "5:23/km",
-    "elevation_gain_m": 54,
-    "ascii_map": "─●────────╮\n          │\n          ╰────╮\n               │\n               │\n               │\n               │\n  ╭────────────╯\n  │\n  ●"
+    "id": "21296701637",
+    "url": "https://www.strava.com/activities/21296701637",
+    "date_label": "wed 9 dec",
+    "description": "what if we hung out at the liberty and justice for all bench? 👉👈",
+    "distance_km": 5.3,
+    "duration_human": "34m 47",
+    "pace_human": "6:31/km",
+    "elevation_gain_m": 29,
+    "ascii_map": "●─────────╮\n          │\n          ╰────╮\n               │\n               │\n               │\n               │\n  ╭────────────╯\n  │\n ●╯"
   }
 }
