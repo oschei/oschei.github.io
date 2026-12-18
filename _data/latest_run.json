@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T16:16:08Z",
+  "generated_at": "2026-12-18T16:00:00Z",
   "activity": {
-    "id": "21378591367",
-    "url": "https://www.strava.com/activities/21378591367",
-    "date_label": "thu 17 dec",
-    "description": "spamming 5ks because i cba to find a diff route",
-    "distance_km": 5.4,
-    "duration_human": "35m 11",
-    "pace_human": "6:34/km",
+    "id": "21389371615",
+    "url": "https://www.strava.com/activities/21389371615",
+    "date_label": "fri 18 dec",
+    "description": "wall cats",
+    "distance_km": 5.3,
+    "duration_human": "34m 18",
+    "pace_human": "6:26/km",
     "elevation_gain_m": 22,
-    "ascii_map": "●────────┬╮\n         ╰┤\n          ╰────╮\n               │\n               │\n               │\n               │\n  ╭────────────╯\n  │\n  ●"
+    "ascii_map": "●─────────╮\n          │\n          ╰────╮\n               │\n               │\n               │\n               │\n  ╭────────────╯\n  │\n  ●"
   }
 }
