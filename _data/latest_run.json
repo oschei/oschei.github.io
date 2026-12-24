@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T06:02:52Z",
+  "generated_at": "2026-12-24T07:38:57Z",
   "activity": {
-    "id": "21439581633",
-    "url": "https://www.strava.com/activities/21439581633",
-    "date_label": "wed 23 dec",
-    "description": "back on the home route and it feels so good",
-    "distance_km": 8.0,
-    "duration_human": "52m 11",
-    "pace_human": "6:30/km",
-    "elevation_gain_m": 103,
-    "ascii_map": "       ●─●┬┬──┬─\n          ╰┤  │\n           ╰─┬┤\n             ├╯\n             │\n          ╭┬┬╯\n          ╰┼┤\n           ├┴───\n╭┬─────────╯\n╰╯"
+    "id": "21450912141",
+    "url": "https://www.strava.com/activities/21450912141",
+    "date_label": "thu 24 dec",
+    "description": "forgot my chest light again so that kilometer in the dark had me spooked fr",
+    "distance_km": 13.2,
+    "duration_human": "1h 19",
+    "pace_human": "6:01/km",
+    "elevation_gain_m": 156,
+    "ascii_map": "   ●●╮\n    ╰┤\n     │\n    ╭┤\n    ├┤\n ╭┬─┴╯\n╭┼┤\n╰┴┴───┬╮\n      ╰┴────╮\n            ╰───"
   }
 }
