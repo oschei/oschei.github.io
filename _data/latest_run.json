@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T07:38:57Z",
+  "generated_at": "2026-12-25T07:35:11Z",
   "activity": {
-    "id": "21450912141",
-    "url": "https://www.strava.com/activities/21450912141",
-    "date_label": "thu 24 dec",
-    "description": "forgot my chest light again so that kilometer in the dark had me spooked fr",
+    "id": "21460755746",
+    "url": "https://www.strava.com/activities/21460755746",
+    "date_label": "fri 25 dec",
+    "description": "all i want for christmas is a 13k GA run with two sets of 6x100m strides",
     "distance_km": 13.2,
-    "duration_human": "1h 19",
-    "pace_human": "6:01/km",
-    "elevation_gain_m": 156,
+    "duration_human": "1h 21",
+    "pace_human": "6:07/km",
+    "elevation_gain_m": 199,
     "ascii_map": "   ●●╮\n    ╰┤\n     │\n    ╭┤\n    ├┤\n ╭┬─┴╯\n╭┼┤\n╰┴┴───┬╮\n      ╰┴────╮\n            ╰───"
   }
 }
