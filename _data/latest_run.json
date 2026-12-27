@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T07:07:59Z",
+  "generated_at": "2026-12-27T07:35:35Z",
   "activity": {
-    "id": "21469337874",
-    "url": "https://www.strava.com/activities/21469337874",
-    "date_label": "sat 26 dec",
-    "description": "g g g g day mate what a pearler have a good one legends",
-    "distance_km": 11.3,
-    "duration_human": "1h 11",
-    "pace_human": "6:19/km",
-    "elevation_gain_m": 139,
-    "ascii_map": "       ●●┬┬┬─\n         ╰┴┤\n           │\n          ╭╯\n         ╭┤\n         ├┼──\n   ╭┬────┴╯\n╭┬┬┼┤\n╰┴┴┴┴────────┬╮\n             ╰┴─"
+    "id": "21481137094",
+    "url": "https://www.strava.com/activities/21481137094",
+    "date_label": "sun 27 dec",
+    "description": "thus concludes five straight for 61km and now commence marathon block babyyyy",
+    "distance_km": 16.4,
+    "duration_human": "1h 37",
+    "pace_human": "5:58/km",
+    "elevation_gain_m": 237,
+    "ascii_map": "    ╭●\n ╭┬─╯\n ├┤   ●╮\n─┼┤    │\n ╰┤    │\n  ╰─┬┬─┴─\n    ├┤\n    ╰┴─────╮\n           ╰───╮\n               │"
   }
 }
