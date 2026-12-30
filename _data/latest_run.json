@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T07:44:03Z",
+  "generated_at": "2026-12-30T07:32:38Z",
   "activity": {
-    "id": "21505453312",
-    "url": "https://www.strava.com/activities/21505453312",
-    "date_label": "tue 29 dec",
-    "description": "elapsed time way up because this silly bean kept following me into the street so I had to make sure the bench was a good spot to stay before continuing",
-    "distance_km": 14.7,
-    "duration_human": "1h 30",
-    "pace_human": "6:09/km",
-    "elevation_gain_m": 124,
-    "ascii_map": "   ●●╮\n    ├┤\n    ├┤\n    ├┤\n    ├╯\n ╭┬─╯\n─┴┤\n  ╰─────╮\n        ╰─────╮\n              ╰─"
+    "id": "21518321760",
+    "url": "https://www.strava.com/activities/21518321760",
+    "date_label": "wed 30 dec",
+    "description": "this plans hr cap on recovery runs will either make me insanely op or straight up insane",
+    "distance_km": 10.3,
+    "duration_human": "1h 11",
+    "pace_human": "6:59/km",
+    "elevation_gain_m": 77,
+    "ascii_map": "         ●─●┬┬┬─\n           ╰┴┴┤\n              │\n             ╭╯\n           ╭┬┤\n           ├┼┼╮\n    ╭┬─────┴┴┴┴─\n  ╭┬┼┤\n──┴┴┼┤\n    ╰┴────────"
   }
 }
