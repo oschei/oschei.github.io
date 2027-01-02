@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T07:25:56Z",
+  "generated_at": "2027-01-02T07:30:34Z",
   "activity": {
-    "id": "21530232963",
-    "url": "https://www.strava.com/activities/21530232963",
-    "date_label": "thu 31 dec",
-    "description": "rainy run to close out 2026 bringing the total to 2876km/1787mi for the year. what a great year see you all in 2027",
-    "distance_km": 15.8,
-    "duration_human": "1h 34",
-    "pace_human": "6:01/km",
-    "elevation_gain_m": 236,
-    "ascii_map": "   ●●╮\n    ├╯\n    │\n    │\n ╭┬─┴─\n╭┼┤\n╰┴┴────╮\n       ╰─────╮\n             ├╮\n             ╰┴─"
+    "id": "21552675380",
+    "url": "https://www.strava.com/activities/21552675380",
+    "date_label": "sat 2 jan",
+    "description": "ngl it’s quite the ego bruiser starting the year with rest day into recovery run",
+    "distance_km": 8.1,
+    "duration_human": "54m 08",
+    "pace_human": "6:40/km",
+    "elevation_gain_m": 92,
+    "ascii_map": "       ●─●─┬──┬─\n           │  │\n           ╰─┬┤\n             ├╯\n             │\n          ╭┬┬┤\n          ├┼┼┤\n         ╭┼┴┴┴──\n ╭┬──────┴╯\n─┴╯"
   }
 }
